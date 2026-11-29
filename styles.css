@@ -1,0 +1,137 @@
+:root {
+  --paper-bg: #FAF7F2;
+  --paper-outer: #EFE9E1;
+  --charcoal: #222222;
+  --charcoal-soft: #3D3937;
+  --magenta: #C91871;
+  --magenta-bright: #D61C7B;
+  --rosegold: #C88D7F;
+  --rosegold-light: #D9A79A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--paper-outer);
+  color: var(--charcoal);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-backdrop {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(214, 28, 123, 0.06), transparent 45%),
+    radial-gradient(circle at 85% 88%, rgba(200, 141, 127, 0.12), transparent 50%),
+    linear-gradient(160deg, #F3EEE7 0%, #EAE3DA 100%);
+}
+
+.cotton-card {
+  background-color: var(--paper-bg);
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 24px 60px -15px rgba(55, 35, 30, 0.16),
+    0 4px 18px -2px rgba(55, 35, 30, 0.07),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.7);
+}
+
+.paper-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.42;
+  mix-blend-mode: multiply;
+  z-index: 1;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.18'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperNoise)' opacity='0.28'/%3E%3C/svg%3E");
+}
+
+.font-serif-title {
+  font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-serif-elegant {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+}
+
+.font-script {
+  font-family: 'Dancing Script', cursive;
+}
+
+@keyframes swaySlow {
+  0%, 100% { transform: rotate(-1.6deg); }
+  50% { transform: rotate(1.6deg); }
+}
+
+@keyframes swayMedium {
+  0%, 100% { transform: rotate(2.1deg); }
+  50% { transform: rotate(-1.9deg); }
+}
+
+.pendulum-large {
+  transform-origin: top center;
+  animation: swaySlow 7.5s ease-in-out infinite;
+}
+
+.pendulum-small {
+  transform-origin: top center;
+  animation: swayMedium 6.2s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.72; transform: scale(1) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.18) rotate(12deg); }
+}
+
+.star-twinkle {
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+.star-twinkle-delay {
+  animation: twinkle 4.2s ease-in-out 1.4s infinite;
+}
+
+.disco-clickable {
+  cursor: pointer;
+  transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.disco-clickable:hover {
+  filter: drop-shadow(0 0 12px rgba(214, 28, 123, 0.38));
+}
+
+.disco-clickable:active {
+  transform: scale(0.96);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up {
+  animation: fadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.32s; }
+.delay-4 { animation-delay: 0.44s; }
+.delay-5 { animation-delay: 0.56s; }
+
+.toast-enter {
+  opacity: 0;
+  transform: translate(-50%, 14px);
+  pointer-events: none;
+  transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.toast-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+  pointer-events: auto;
+}
