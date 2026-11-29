@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 820" fill="none">
+  <defs>
+    <linearGradient id="roseGold" x1="24" y1="28" x2="518" y2="796" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9A79A"/>
+      <stop offset=".45" stop-color="#C88D7F"/>
+      <stop offset=".75" stop-color="#E5BFB4"/>
+      <stop offset="1" stop-color="#B97B6D"/>
+    </linearGradient>
+    <linearGradient id="magenta" x1="522" y1="48" x2="20" y2="768" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D61C7B"/>
+      <stop offset=".5" stop-color="#E568A4"/>
+      <stop offset="1" stop-color="#C91871"/>
+    </linearGradient>
+  </defs>
+  <polygon points="24,42 504,28 518,782 36,796" stroke="url(#roseGold)" stroke-width="2" opacity=".92"/>
+  <polygon points="42,24 522,48 500,794 20,768" stroke="url(#magenta)" stroke-width="1.8" opacity=".88"/>
+  <polygon points="32,34 512,38 509,788 28,782" stroke="url(#roseGold)" stroke-width=".9" opacity=".45"/>
+</svg>
