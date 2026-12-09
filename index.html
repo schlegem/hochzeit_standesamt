@@ -148,7 +148,7 @@
       <div class="fade-up flex items-center justify-center gap-3 sm:gap-4 mb-3 sm:mb-4">
         <img src="./assets/star.svg" class="w-3.5 h-3.5 star-twinkle" alt="" aria-hidden="true" />
         <p class="font-serif-title uppercase tracking-[0.22em] text-lg sm:text-2xl font-medium text-[#222222] select-none">
-          SAVE THE DATE
+          EINLADUNG ZUR HOCHZEIT
         </p>
         <img src="./assets/star.svg" class="w-3.5 h-3.5 star-twinkle-delay" alt="" aria-hidden="true" />
       </div>
@@ -170,42 +170,69 @@
       <!-- Subtle rose-gold divider -->
       <div class="fade-up delay-2 w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C88D7F] to-transparent mb-6"></div>
 
-      <!-- 4. Date -->
+     <!-- 4. Date and locations -->
       <div class="fade-up delay-3 mb-7 sm:mb-8">
-        <p class="text-lg sm:text-[1.3rem] font-normal tracking-wide text-[#222222]">
-          19. März 2027 um 13:45 Uhr
-        </p>
-        <p class="mt-1 text-sm sm:text-base font-normal tracking-wide text-[#222222]">
-          Mandlstraße 14, 80802 München
+        <p class="mb-3 text-lg sm:text-[1.3rem] font-normal tracking-wide text-[#222222]">
+          am 19. März 2027
         </p>
       </div>
 
       <!-- 5. Sleek Action Buttons: Save to Calendar (.ics) & Confetti Celebration -->
-      <div class="fade-up delay-5 flex flex-wrap items-center justify-center gap-3 mb-8 sm:mb-10">
-        <button
-          id="btn-save-calendar"
-          type="button"
-          class="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
-        >
-          <img src="./assets/calendar.svg" class="w-4 h-4" alt="" aria-hidden="true" />
-          <span>In den Kalender speichern</span>
-        </button>
+      <div class="fade-up delay-5 flex flex-col items-center gap-3 mb-8 sm:mb-10">
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <button
+            id="btn-save-calendar"
+            type="button"
+            class="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+          >
+            <img src="./assets/calendar.svg" class="w-4 h-4" alt="" aria-hidden="true" />
+            <span>Kalender</span>
+          </button>
 
-        <button
-          id="btn-confetti"
-          type="button"
-          class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#C91871] bg-[#FAF7F2]/90 border border-[#C88D7F]/70 hover:border-[#C91871] hover:bg-[#C91871]/5 active:scale-[0.98] transition-all duration-300 cursor-pointer"
-          aria-label="Konfetti auslösen"
-        >
-          <img src="./assets/sparkles.svg" class="w-4 h-4" alt="" aria-hidden="true" />
-          <span>Konfetti!</span>
-        </button>
+          <button
+            id="btn-schedule"
+            type="button"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+            aria-haspopup="dialog"
+            aria-controls="schedule-dialog"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3.25 2" />
+            </svg>
+            <span>Ablauf</span>
+          </button>
+
+          <button
+            id="btn-hotels"
+            type="button"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+            aria-haspopup="dialog"
+            aria-controls="hotel-dialog"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M9 7h1m4 0h1M9 11h1m4 0h1M9 15h1m4 0h1M11 21v-3h2v3" />
+            </svg>
+            <span>Hotels</span>
+          </button>
+
+          <button
+            id="btn-confetti"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#C91871] bg-[#FAF7F2]/90 border border-[#C88D7F]/70 hover:border-[#C91871] hover:bg-[#C91871]/5 active:scale-[0.98] transition-all duration-300 cursor-pointer"
+            aria-label="Konfetti auslösen"
+          >
+            <img src="./assets/sparkles.svg" class="w-4 h-4" alt="" aria-hidden="true" />
+            <span>Konfetti!</span>
+          </button>
+        </div>
       </div>
 
       <!-- 6. Footer Note: Weitere Infos folgen. -->
       <footer class="fade-up delay-5 flex items-center justify-center gap-3 text-lg sm:text-xl font-serif-elegant font-semibold tracking-wide text-[#C91871]">
         <img src="./assets/star-rose.svg" class="w-4 h-4" alt="" aria-hidden="true" />
-        <span>Weitere Infos folgen.</span>
+        <span>Bitte gebt uns bis</span>
+        <span>zum 1. März 2027 Bescheid.</span>
         <img src="./assets/star.svg" class="w-4 h-4" alt="" aria-hidden="true" />
       </footer>
 
@@ -228,5 +255,8 @@
        .ics Calendar Generator & Interactive Confetti Burst
        ===================================================================== -->
   <script src="./assets/script.js"></script>
+  <script src="./assets/hotel-popup.js"></script>
+  <script src="./assets/gifts-popup.js"></script>
+  <script src="./assets/schedule-popup.js"></script>
 </body>
 </html>
