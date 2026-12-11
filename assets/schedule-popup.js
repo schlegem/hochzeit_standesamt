@@ -21,8 +21,8 @@
       </h2>
       <div id="schedule-dialog-description" class="mt-5 space-y-5 text-sm sm:text-base text-[#222222]">
         <section>
-          <h3 class="mb-2 font-serif-title text-xl font-semibold">Trauung</h3>
-          <p>um 13:45 Uhr</p>
+          <h3 class="mb-2 font-serif-title text-xl font-semibold">Treffpunkt</h3>
+          <p>ab 13:30Uhr</p>
           <p class="mt-1 text-sm">
             <a
               href="https://maps.app.goo.gl/JnJRckgkKEP93jSX7"
@@ -30,17 +30,23 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Mandlstraße 14, 80802 München
+              Standesamt Mandlstraße 14, 80802 München
             </a>
+          </p>
+        </section>
+        <section class="text-[#C91871]">
+          <h3 class="mb-2 font-serif-title text-xl font-semibold">Trauung</h3>
+          <p>um 13:45 Uhr</p>
+          <p class="mt-1 text-sm">
           </p>
         </section>
         <section>
           <h3 class="mb-2 font-serif-title text-xl font-semibold">Pause</h3>
-          <p>von 15:00 Uhr bis 18:00 Uhr</p>
+          <p>von 15:00 Uhr bis 17:45 Uhr</p>
         </section>
         <section>
           <h3 class="mb-2 font-serif-title text-xl font-semibold">Feier</h3>
-          <p>um 18:00 Uhr</p>
+          <p>um 17:45 Uhr</p>
           <p class="mt-1 text-sm">
             <a
               href="https://maps.app.goo.gl/NrCCnuXdTsLW4gbx9"
