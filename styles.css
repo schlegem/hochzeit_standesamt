@@ -135,3 +135,87 @@ html, body {
   transform: translate(-50%, 0);
   pointer-events: auto;
 }
+
+.info-dialog {
+  width: min(90vw, 460px);
+  max-width: none;
+  padding: 0;
+  border: 1px solid rgba(200, 141, 127, 0.6);
+  border-radius: 1rem;
+  color: var(--charcoal);
+  background: var(--paper-bg);
+  box-shadow: 0 24px 60px -15px rgba(55, 35, 30, 0.3);
+}
+
+.info-dialog::backdrop {
+  background: rgba(34, 34, 34, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.info-dialog-content {
+  position: relative;
+  padding: 2rem;
+}
+
+.info-dialog-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.85rem;
+  display: inline-flex;
+  width: 2.25rem;
+  height: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 9999px;
+  color: var(--charcoal);
+  background: transparent;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.info-dialog-close:hover {
+  color: var(--magenta);
+  background: rgba(201, 24, 113, 0.08);
+}
+
+.info-dialog-close:focus-visible {
+  outline: 2px solid var(--magenta);
+  outline-offset: 2px;
+}
+
+.hotel-list {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.hotel-list li::marker {
+  color: var(--magenta);
+}
+
+.hotel-list a {
+  color: var(--magenta);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.hotel-list a:hover {
+  color: var(--magenta-bright);
+  text-decoration-thickness: 2px;
+}
+
+.hotel-list a:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid var(--magenta);
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .info-dialog-content {
+    padding: 1.5rem;
+  }
+}
